@@ -226,3 +226,26 @@
 .mk-career-large,.mk-career-small{min-width:0;grid-auto-rows:auto;align-items:start}
 .mk-career-large{grid-template-columns:minmax(0,1fr)}
 @media(max-width:800px){.mk-panel:is(.mk-yalda,.mk-black,.mk-career){padding-top:16px}}
+
+/* Portfolio artwork update: photographic devices and original high-resolution UI. */
+.cover-art.cover-device{padding:0;display:block;aspect-ratio:4/3;min-height:0}
+.cover-device.cover-growly{background:#05a981}
+.cover-device.cover-taskulu{background:#cbb3ef}
+.cover-device.cover-pace{background:#d2c8bc}
+.cover-art.cover-device>img{display:block;position:static;inset:auto;width:100%;height:100%;max-width:100%;object-fit:contain;transform:none;border-radius:0}
+.case-ctas{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;align-items:center}
+.case-task-mark svg{width:62%;height:62%}
+.growly-case .growly-hero-art{aspect-ratio:4/3;object-fit:contain;background:#05a981}
+.growly-device-stage{--stage:#d7e9e2;position:relative;padding:clamp(12px,4.6vw,65px);border:0!important;border-radius:16px;background:linear-gradient(145deg,var(--stage),#f4f4f1);isolation:isolate}
+.growly-device-stage.lilac{--stage:#dfdcef}
+.growly-device-stage.stone{--stage:#e9dfd0}
+.growly-device-stage.sage{--stage:#bddece}
+.growly-device-stage.blue{--stage:#d6e5ec}
+.growly-device-stage::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(132deg,transparent 30%,#fff5 31%,#fff5 51%,transparent 52%);z-index:-1}
+.growly-desktop{width:100%;border:clamp(4px,.65vw,9px) solid #242b29;border-radius:clamp(8px,1.3vw,16px);background:#242b29;overflow:hidden;box-shadow:0 2px 3px #10271a22,0 16px 35px #253c3140}
+.growly-case .growly-desktop img{width:100%;height:auto;border-radius:clamp(3px,.5vw,7px);display:block}
+.growly-case .subscription-composition{background:linear-gradient(135deg,#d2e8de,#f4f7ee);border:1px solid #dfe4dd}
+.growly-case .subscription-phone{width:min(100%,276px);max-height:none;aspect-ratio:9/19.5;padding:7px;background:linear-gradient(140deg,#4f5954,#121d18 35%,#2d3631);border:1px solid #87968e;border-radius:31px;box-shadow:0 19px 36px #18352743;overflow:hidden}
+.growly-phone-screen{height:100%;border-radius:24px;overflow:auto;scrollbar-width:thin;background:#fff}
+.growly-case .subscription-phone img{border-radius:0;width:100%;height:auto;max-height:none}
+@media(max-width:540px){.case-ctas{justify-content:flex-start}.growly-device-stage{border-radius:10px;padding:12px}.growly-case .subscription-phone{width:min(100%,245px)}}
