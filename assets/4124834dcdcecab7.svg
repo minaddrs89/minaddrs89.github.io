@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64.75" height="64.75" viewBox="0 0 64.75 64.75" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="construction-tile">
+<path id="Vector" d="M49.375 0.375H15.375C7.09073 0.375 0.375 7.09073 0.375 15.375V49.375C0.375 57.6593 7.09073 64.375 15.375 64.375H49.375C57.6593 64.375 64.375 57.6593 64.375 49.375V15.375C64.375 7.09073 57.6593 0.375 49.375 0.375Z" fill="url(#paint0_linear_0_35)" stroke-width="0.75" stroke="#CFD1D4"/>
+<path id="Vector_2" opacity="0.37" d="M16.375 2.375V62.375M32.375 1.375V63.375M48.375 2.375V62.375M2.375 16.375H62.375M1.375 32.375H63.375M2.375 48.375H62.375" stroke-width="0.6" stroke="#B6BBC1"/>
+<path id="Vector_3" opacity="0.3" d="M17.375 8.375H47.375C52.3456 8.375 56.375 12.4044 56.375 17.375V47.375C56.375 52.3456 52.3456 56.375 47.375 56.375H17.375C12.4044 56.375 8.375 52.3456 8.375 47.375V17.375C8.375 12.4044 12.4044 8.375 17.375 8.375Z" stroke-width="0.6" stroke="#B6BBC1"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_35" x1="4.375" y1="0.375002" x2="58.375" y2="65.375" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#E5E7E9" stop-opacity="0.55"/>
+</linearGradient>
+</defs>
+</svg>
